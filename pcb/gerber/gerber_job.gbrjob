@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-12-02T15:23:50Z",
+        "GenerationSoftware": {
+            "Application": "Fusion Electronics",
+            "Vendor": "Autodesk",
+            "Version": "9.7.0"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.6608,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "ELECTRO III REVISAR PCB PRELIMINAR"
+        },
+        "Owner": "Santiago Pareja <santiagopareja@uninorte.edu.co>",
+        "Size": {
+            "X": 116.82,
+            "Y": 108.89
+        }
+    }
+}
